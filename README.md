@@ -208,6 +208,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -258,4 +259,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
