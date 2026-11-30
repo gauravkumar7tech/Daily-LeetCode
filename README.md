@@ -21,6 +21,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0724-find-pivot-index](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0724-find-pivot-index) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -110,6 +111,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0169-majority-element) |
 | [0380-insert-delete-getrandom-o1](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
+| [1357-apply-discount-every-n-orders](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3934-smallest-unique-subarray](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3934-smallest-unique-subarray) |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
+| [1357-apply-discount-every-n-orders](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Randomized
 |  |
 | ------- |
