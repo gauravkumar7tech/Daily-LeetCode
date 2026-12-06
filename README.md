@@ -28,6 +28,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2974-minimum-number-game](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2974-minimum-number-game) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -209,6 +210,7 @@
 | [0100-same-tree](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -282,6 +284,7 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -298,4 +301,16 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
