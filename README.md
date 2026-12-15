@@ -27,6 +27,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -228,6 +229,7 @@
 | [0100-same-tree](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -236,6 +238,7 @@
 | [0100-same-tree](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -250,6 +253,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Ordered Set
 |  |
