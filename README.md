@@ -27,6 +27,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -58,6 +59,7 @@
 | [0088-merge-sorted-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
@@ -214,6 +216,7 @@
 | [0097-interleaving-string](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0097-interleaving-string) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
