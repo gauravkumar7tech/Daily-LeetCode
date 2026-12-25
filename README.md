@@ -117,6 +117,7 @@
 | [0189-rotate-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
+| [0672-bulb-switcher-ii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -243,6 +244,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
@@ -252,6 +254,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1992-find-all-groups-of-farmland) |
@@ -366,4 +369,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
