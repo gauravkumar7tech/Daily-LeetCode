@@ -227,6 +227,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/3934-smallest-unique-subarray) |
@@ -386,4 +387,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gauravkumar7tech/Daily-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
